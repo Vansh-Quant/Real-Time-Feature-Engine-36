@@ -1,0 +1,7 @@
+# Python bytecode compilation caches
+__pycache__/
+*.pyc
+
+# Local IDE configuration layers
+.vscode/
+.DS_Store
